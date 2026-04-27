@@ -1,0 +1,12 @@
+{
+  "name": "label-reader-ral",
+  "version": "1.0.0",
+  "description": "AI-powered survey label reader for rope access work",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
